@@ -51,17 +51,19 @@ Output: false
 ## Solution
 
 **Language:** C  
-**Runtime:** 0 ms  
-**Memory:** 8.3 MB  
-**Submitted:** 2026-12-28T04:48:14.099Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 8.2 MB (beats 77.69%)  
+**Submitted:** 2026-12-28T05:02:48.869Z  
 
 ```c
 bool isPowerOfTwo(int n) {
+    if(n<=0)
+        return false;
     if(n==1)
-    return true;
-    if(n%3 == 0 )
-    return false;
-   return(n=n/2);
+        return true;
+    if(n%2 != 0 )
+        return false;
+   return isPowerOfTwo(n/2);
 }
 ```
 
