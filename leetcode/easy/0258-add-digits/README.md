@@ -43,24 +43,20 @@ Output: 0
 ## Solution
 
 **Language:** C  
-**Runtime:** 2 ms (beats 8.00%)  
-**Memory:** 8.8 MB (beats 97.72%)  
-**Submitted:** 2026-12-28T04:06:45.408Z  
+**Runtime:** 1 ms (beats 32.69%)  
+**Memory:** 8.9 MB (beats 51.10%)  
+**Submitted:** 2026-12-28T04:21:08.506Z  
 
 ```c
 int addDigits(int num) {
-    int digits ;
-    
-        while(num>=10){
-            long sum = 0 ;
-            while(num!=0){
-                digits = num%10;
-                sum += digits;
-                num=num/10;
-            }
-            num=sum;
-        }
+    if(num<10)
         return num;
+        long sum = 0;
+    while (num!=0){
+        sum = sum + num %10;
+        num = num/10;
+    }
+    return addDigits(sum);
 }
 ```
 
