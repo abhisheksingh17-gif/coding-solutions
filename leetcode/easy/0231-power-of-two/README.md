@@ -52,14 +52,14 @@ Output: false
 
 **Language:** C  
 **Runtime:** 0 ms  
-**Memory:** 8.4 MB  
-**Submitted:** 2026-12-28T04:46:48.781Z  
+**Memory:** 8.3 MB  
+**Submitted:** 2026-12-28T04:48:14.099Z  
 
 ```c
 bool isPowerOfTwo(int n) {
     if(n==1)
     return true;
-    if(n%2 != 0 )
+    if(n%3 == 0 )
     return false;
    return(n=n/2);
 }
