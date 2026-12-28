@@ -1,14 +1,10 @@
 int addDigits(int num) {
-    int digits ;
-    
-        while(num>=10){
-            long sum = 0 ;
-            while(num!=0){
-                digits = num%10;
-                sum += digits;
-                num=num/10;
-            }
-            num=sum;
-        }
+    if(num<10)
         return num;
+        long sum = 0;
+    while (num!=0){
+        sum = sum + num %10;
+        num = num/10;
+    }
+    return addDigits(sum);
 }
