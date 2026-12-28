@@ -52,18 +52,12 @@ Output: false
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 8.2 MB (beats 77.69%)  
-**Submitted:** 2026-12-28T05:02:48.869Z  
+**Memory:** 8.3 MB (beats 36.50%)  
+**Submitted:** 2026-12-28T05:19:16.113Z  
 
 ```c
 bool isPowerOfTwo(int n) {
-    if(n<=0)
-        return false;
-    if(n==1)
-        return true;
-    if(n%2 != 0 )
-        return false;
-   return isPowerOfTwo(n/2);
+    return(n>0&&(n&(n-1))==0);
 }
 ```
 
